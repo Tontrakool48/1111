@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบเลือกตั้งออนไลน์</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="hero">
+    <div class="hero-top">
+      <span class="hero-icon">🗳️</span>
+      <h1 class="hero-title">ระบบ<span>เลือกตั้ง</span>ออนไลน์</h1>
+    </div>
+    <p class="hero-sub">ONLINE VOTING SYSTEM</p>
+    <div class="hero-pills">
+      <div class="pill"><div class="pill-dot"></div> Live Real-time</div>
+      <div class="pill">🔒 ปลอดภัย</div>
+      <div class="pill">⚡ รวดเร็ว</div>
+    </div>
+  </div>
+
+  <div class="candidates">
+
+    <!-- ผู้สมัครหมายเลข 1 -->
+    <div class="cand-card" id="card-1">
+      <div class="avatar-wrap">
+        <img class="avatar-img green-border" src="candidate1.png" alt="ต้นตระกูล ดำเรือง">
+        <div class="num-chip chip-green">1</div>
+      </div>
+      <p class="cand-name">(ต้น) ต้นตระกูล</p>
+      <p class="cand-name2">ดำเรือง</p>
+      <p class="cand-sub">ผู้สมัครหมายเลข 1</p>
+      <div class="bar-wrap"><div class="bar-fill bg" id="bar-1" style="width:0%"></div></div>
+      <p class="pct" id="count-1">0 คะแนน (0%)</p>
+      <button class="vote-btn btn-g" id="btn-1" onclick="castVote(1)">เลือก</button>
+    </div>
+
+    <!-- ผู้สมัครหมายเลข 2 -->
+    <div class="cand-card" id="card-2">
+      <div class="avatar-wrap">
+        <img class="avatar-img orange-border" src="candidate2.png" alt="พงษ์พิพัฒน์ กองดี">
+        <div class="num-chip chip-orange">2</div>
+      </div>
+      <p class="cand-name">(ลีโอ) พงษ์พิพัฒน์</p>
+      <p class="cand-name2">กองดี</p>
+      <p class="cand-sub">ผู้สมัครหมายเลข 2</p>
+      <div class="bar-wrap"><div class="bar-fill bo" id="bar-2" style="width:0%"></div></div>
+      <p class="pct" id="count-2">0 คะแนน (0%)</p>
+      <button class="vote-btn btn-o" id="btn-2" onclick="castVote(2)">เลือก</button>
+    </div>
+
+  </div>
+
+  <div class="stats-card">
+    <div class="stat-item">
+      <div class="stat-num green" id="v1-num">0</div>
+      <div class="stat-label">ต้นตระกูล</div>
+    </div>
+    <div class="divider-v"></div>
+    <div class="stat-item">
+      <div class="stat-num orange" id="total-num">0</div>
+      <div class="stat-label">ผู้ลงคะแนน</div>
+    </div>
+    <div class="divider-v"></div>
+    <div class="stat-item">
+      <div class="stat-num orange" id="v2-num">0</div>
+      <div class="stat-label">พงษ์พิพัฒน์</div>
+    </div>
+  </div>
+
+  <p class="status" id="status-msg">กำลังโหลดข้อมูล...</p>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
